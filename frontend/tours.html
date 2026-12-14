@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Туры — JOL.KG</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">JOL<span>.</span>KG</a>
+
+    <nav class="navigation">
+        <a href="index.html">Главная</a>
+        <a href="tours.html" class="active">Туры</a>
+        <a href="index.html#destinations">Направления</a>
+        <a href="index.html#about">О нас</a>
+    </nav>
+
+    <a href="login.html" class="login-btn">Войти ↗</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
+</header>
+
+<main>
+    <section class="catalog-hero">
+        <div class="catalog-hero-content">
+            <span class="catalog-label">JOL.KG / ПУТЕШЕСТВИЯ</span>
+            <h1>Найди своё<br><span>приключение.</span></h1>
+            <p>
+                От бирюзовых озёр до величественных гор.
+                Выбирай маршрут и открывай Кыргызстан.
+            </p>
+        </div>
+        <div class="catalog-count">НАШИ МАРШРУТЫ — 06</div>
+    </section>
+
+    <section class="catalog-section">
+
+        <div class="catalog-top">
+            <div>
+                <span class="section-tag">КОЛЛЕКЦИЯ ПУТЕШЕСТВИЙ</span>
+                <h2>Популярные туры</h2>
+            </div>
+            <span class="results-count" id="resultsCount">6 путешествий</span>
+        </div>
+
+        <div class="tour-controls">
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="search" id="tourSearch"
+                       placeholder="Найти направление...">
+            </div>
+
+            <select id="regionFilter">
+                <option value="all">Все регионы</option>
+                <option value="Иссык-Куль">Иссык-Куль</option>
+                <option value="Нарын">Нарын</option>
+                <option value="Ош">Ош</option>
+                <option value="Джалал-Абад">Джалал-Абад</option>
+            </select>
+
+            <select id="sortFilter">
+                <option value="default">Сначала популярные</option>
+                <option value="cheap">Сначала дешевле</option>
+                <option value="expensive">Сначала дороже</option>
+            </select>
+        </div>
+
+        <div class="category-filters">
+            <button class="filter-btn active" data-category="all">Все туры</button>
+            <button class="filter-btn" data-category="mountain">Горы</button>
+            <button class="filter-btn" data-category="lake">Озёра</button>
+            <button class="filter-btn" data-category="culture">Культура</button>
+            <button class="filter-btn" data-category="adventure">Приключения</button>
+        </div>
+
+        <div class="tours-grid" id="toursGrid">
+
+            <article class="tour-card"
+                data-title="Иссык-Куль"
+                data-region="Иссык-Куль"
+                data-category="lake"
+                data-price="8500">
+                <div class="tour-image">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Иссык-Куль">
+                    <span class="tour-badge">ПОПУЛЯРНЫЙ</span>
+                    <span class="tour-number">01</span>
+                </div>
+                <div class="tour-details">
+                    <div class="tour-location">◉ ИССЫК-КУЛЬСКАЯ ОБЛАСТЬ</div>
+                    <h3>Иссык-Куль: отдых у озера</h3>
+                    <p>Насладись чистой водой, горными пейзажами и атмосферой отдыха.</p>
+                    <div class="tour-meta">
+                        <span>◷ 3 дня</span>
+                        <span>◈ Групповой</span>
+                    </div>
+                    <div class="tour-bottom">
+                        <div><small>от</small><strong>8 500 сом</strong></div>
+                        <a href="detail.html?id=1" class="tour-arrow">↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="tour-card"
+                data-title="Ала-Куль"
+                data-region="Иссык-Куль"
+                data-category="mountain"
+                data-price="12500">
+                <div class="tour-image">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="Ала-Куль">
+                    <span class="tour-number">02</span>
+                </div>
+                <div class="tour-details">
+                    <div class="tour-location">◉ ИССЫК-КУЛЬСКАЯ ОБЛАСТЬ</div>
+                    <h3>Ала-Куль: горный маршрут</h3>
+                    <p>Незабываемый поход к высокогорному озеру среди вершин Тянь-Шаня.</p>
+                    <div class="tour-meta">
+                        <span>◷ 4 дня</span>
+                        <span>◈ Поход</span>
+                    </div>
+                    <div class="tour-bottom">
+                        <div><small>от</small><strong>12 500 сом</strong></div>
+                        <a href="detail.html?id=2" class="tour-arrow">↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="tour-card"
+                data-title="Сон-Куль"
+                data-region="Нарын"
+                data-category="culture"
+                data-price="9500">
+                <div class="tour-image">
+                    <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=900" alt="Сон-Куль">
+                    <span class="tour-number">03</span>
+                </div>
+                <div class="tour-details">
+                    <div class="tour-location">◉ НАРЫНСКАЯ ОБЛАСТЬ</div>
+                    <h3>Сон-Куль: жизнь кочевников</h3>
+                    <p>Юрты, лошади, бескрайние пастбища и традиции кыргызского народа.</p>
+                    <div class="tour-meta">
+                        <span>◷ 2 дня</span>
+                        <span>◈ Этно-тур</span>
+                    </div>
+                    <div class="tour-bottom">
+                        <div><small>от</small><strong>9 500 сом</strong></div>
+                        <a href="detail.html?id=3" class="tour-arrow">↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="tour-card"
+                data-title="Алайская долина"
+                data-region="Ош"
+                data-category="adventure"
+                data-price="15000">
+                <div class="tour-image">
+                    <img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?w=900" alt="Горы Алая">
+                    <span class="tour-number">04</span>
+                </div>
+                <div class="tour-details">
+                    <div class="tour-location">◉ ОШСКАЯ ОБЛАСТЬ</div>
+                    <h3>Алайская долина</h3>
+                    <p>Масштабные горные панорамы и путешествие к подножию Памирских вершин.</p>
+                    <div class="tour-meta">
+                        <span>◷ 5 дней</span>
+                        <span>◈ Экспедиция</span>
+                    </div>
+                    <div class="tour-bottom">
+                        <div><small>от</small><strong>15 000 сом</strong></div>
+                        <a href="detail.html?id=4" class="tour-arrow">↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="tour-card"
+                data-title="Арсланбоб"
+                data-region="Джалал-Абад"
+                data-category="mountain"
+                data-price="7000">
+                <div class="tour-image">
+                    <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=900" alt="Арсланбоб">
+                    <span class="tour-number">05</span>
+                </div>
+                <div class="tour-details">
+                    <div class="tour-location">◉ ДЖАЛАЛ-АБАДСКАЯ ОБЛАСТЬ</div>
+                    <h3>Арсланбоб: ореховые леса</h3>
+                    <p>Прогулка по уникальным лесам и знакомство с природой юга страны.</p>
+                    <div class="tour-meta">
+                        <span>◷ 2 дня</span>
+                        <span>◈ Эко-тур</span>
+                    </div>
+                    <div class="tour-bottom">
+                        <div><small>от</small><strong>7 000 сом</strong></div>
+                        <a href="detail.html?id=5" class="tour-arrow">↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="tour-card"
+                data-title="Джети-Огуз"
+                data-region="Иссык-Куль"
+                data-category="adventure"
+                data-price="6500">
+                <div class="tour-image">
+                    <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=900" alt="Природа Кыргызстана">
+                    <span class="tour-number">06</span>
+                </div>
+                <div class="tour-details">
+                    <div class="tour-location">◉ ИССЫК-КУЛЬСКАЯ ОБЛАСТЬ</div>
+                    <h3>Джети-Огуз: красные скалы</h3>
+                    <p>Знаменитые горные скалы, красивые ущелья и прогулки на природе.</p>
+                    <div class="tour-meta">
+                        <span>◷ 1 день</span>
+                        <span>◈ Экскурсия</span>
+                    </div>
+                    <div class="tour-bottom">
+                        <div><small>от</small><strong>6 500 сом</strong></div>
+                        <a href="detail.html?id=6" class="tour-arrow">↗</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+            <h3>Ничего не найдено</h3>
+            <p>Попробуй изменить параметры поиска.</p>
+        </div>
+
+    </section>
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">JOL<span>.</span>KG</a>
+    <p>© 2026 JOL.KG — Путешествуй по Кыргызстану.</p>
+    <a href="index.html">На главную ↑</a>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
